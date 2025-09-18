@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Shayan Khan - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> -->
+</head>
+<body>
+    <header class="sticky-header">
+        <nav>
+            <div class="logo">Muhammad Shayan Khan</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-photo-placeholder">
+                
+            </div>
+            <h1>Muhammad Shayan Khan</h1>
+            <p class="tagline">Sharing Knowledge, Shaping Futures</p>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Muhammad Shayan Khan is a passionate student, content creator, and aspiring entrepreneur. With a strong interest in education, technology, and creative design, he is constantly exploring new ways to grow and share knowledge. Shayan is committed to providing value through design, digital solutions, and educational content that helps students and learners achieve more.</p>
+            <p>He is also a YouTube content creator, where he shares ideas, lessons, and motivational content to inspire others. Beyond academics, Shayan is dedicated to personal development, honesty, and spreading positivity values that reflect in both his work and daily life.</p>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <i class="fab fa-html5"></i>
+                    <h3>HTML5</h3>
+                    <p>Proficient in structuring web content with semantic HTML.</p>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-css3-alt"></i>
+                    <h3>CSS3</h3>
+                    <p>Expert in styling responsive and visually appealing web designs.</p>
+                </div>
+                <div class="skill-item">
+                    <i class="fab fa-react"></i>
+                    <h3>logo Designing</h3>
+                    <p>Expert in adding values to Brand by Designing their Logoes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section bg-light">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="education-timeline">
+                <div class="education-item">
+                    <h3>Intermediate (Pre-Medical)</h3>
+                    <span class="education-year">2025 - Present</span>
+                    <p>Currently pursuing Class 11 (Pre-Medical), building a strong foundation in Biology, Chemistry, and Physics while developing digital skills alongside studies.</p>
+                </div>
+                <div class="education-item">
+                    <h3>Matriculation (Science)</h3>
+                    <span class="education-year">Completed 2025</span>
+                    <p>Successfully completed Class 10 under the Malakand Board with focus on Science subjects, laying the groundwork for higher education and self-learning projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <section id="contact" class="section bg-light">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                    <div class="error-message" id="name-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    <div class="error-message" id="email-error"></div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <div class="error-message" id="message-error"></div>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+                <div class="success-message" id="form-success"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Muhammad Shayan Khan. All rights reserved.</p>
+
+                
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
